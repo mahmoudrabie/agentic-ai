@@ -50,7 +50,7 @@ If this saves you research time, starring the repo helps more builders discover 
 | [⚡ Automation](README-automation.md) | 15 | Process automation and workflow optimization |
 | [📡 Networking](README-networking.md) | 9 | Self-healing networks and routing |
 | [👁️ Vision](README-vision.md) | 9 | Visual agents and multimodal grounding |
-| [🤖 Physical AI/Robotics](README-robotics.md) | 8 | Physical AI, embodied agents, and robot systems |
+| [🤖 Physical AI/Robotics](README-robotics.md) | 9 | Physical AI, embodied agents, and robot systems |
 | [🤖 Foundation Models](README-foundation-models.md) | 8 | Agentic capabilities in foundation models |
 | [⚖️ Ethics and Safety](README-ethics-and-safety.md) | 7 | Alignment, fairness, trust, governance |
 | [🔧 Hardware Design](README-hardware-design.md) | 6 | EDA, chip design, verification |
@@ -76,8 +76,8 @@ Counts use the recorded affiliations in all section tables: one count per unique
 | [Google](https://www.linkedin.com/company/google/) | [Automation], [Framework], [Healthcare], [Reasoning], [Research], [Security], [Software Engineering], [Testing] | 24 |
 | [Microsoft](https://www.linkedin.com/company/microsoft/) | [Automation], [Ethics and Safety], [Foundation Models], [Framework], [Reasoning], [Research], [Security], [Software Engineering], [Testing] | 22 |
 | [University of California, Berkeley](https://www.linkedin.com/school/uc-berkeley/) | [Foundation Models], [Framework], [Physical AI/Robotics], [Research], [Security], [Testing] | 21 |
+| [NVIDIA](https://www.linkedin.com/company/nvidia/) | [Foundation Models], [Framework], [Gaming], [Hardware Design], [Physical AI/Robotics], [Reasoning], [Research], [Security], [Software Engineering], [Vision] | 19 |
 | [National University of Singapore](https://www.linkedin.com/school/national-university-of-singapore/) | [Foundation Models], [Framework], [Healthcare], [Physical AI/Robotics], [Reasoning], [Research], [Security], [Testing] | 18 |
-| [NVIDIA](https://www.linkedin.com/company/nvidia/) | [Foundation Models], [Framework], [Gaming], [Hardware Design], [Physical AI/Robotics], [Reasoning], [Research], [Security], [Software Engineering], [Vision] | 18 |
 | [Meta](https://www.linkedin.com/company/meta/) | [Framework], [Reasoning], [Recommendation], [Research], [Security], [Testing], [Vision] | 16 |
 | [Carnegie Mellon University](https://www.linkedin.com/school/carnegie-mellon-university/) | [Ethics and Safety], [Foundation Models], [Framework], [Healthcare], [Physical AI/Robotics], [Reasoning], [Research], [Security], [Software Engineering], [Testing] | 15 |
 | [Nanyang Technological University](https://www.linkedin.com/school/ntusg/) | [Foundation Models], [Framework], [Reasoning], [Recommendation], [Research], [Security], [Software Engineering], [Testing] | 14 |
@@ -354,6 +354,8 @@ Counts use the recorded affiliations in all section tables: one count per unique
 | [National Centre for Scientific Research Demokritos](https://www.linkedin.com/school/ncsr-demokritos-/) | [Transportation] | 1 |
 | [National Hospital for Neurology and Neurosurgery](https://www.linkedin.com/company/queen-square-neurosurgery/) | [Healthcare] | 1 |
 | [National Sun Yat-sen University](https://www.linkedin.com/school/national-sun-yat-sen-university/) | [Networking] | 1 |
+| [National Taiwan University](https://www.linkedin.com/school/national-taiwan-university/) | [Physical AI/Robotics] | 1 |
+| [National Yang Ming Chiao Tung University](https://www.linkedin.com/school/nycu/) | [Physical AI/Robotics] | 1 |
 | [NetMind AI](https://www.linkedin.com/company/netmind-ai/) | [Research] | 1 |
 | [Neudesic](https://www.linkedin.com/company/neudesic-an-ibm-company/) | [Framework] | 1 |
 | [New Jersey Institute of Technology](https://www.linkedin.com/school/njit/) | [Framework] | 1 |
