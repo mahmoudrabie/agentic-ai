@@ -40,7 +40,7 @@ If this saves you research time, starring the repo helps more builders discover 
 
 | Domain | Researches | Focus |
 | --- | ---: | --- |
-| [⚙️ Framework](README-framework.md) | 69 | Agent runtimes, memory, tools, orchestration |
+| [⚙️ Framework](README-framework.md) | 70 | Agent runtimes, memory, tools, orchestration |
 | [🔬 Research](README-research.md) | 67 | AI scientists, deep research, autonomous discovery |
 | [🛡️ Security](README-security.md) | 60 | Prompt injection, red teaming, cyber agents, defenses |
 | [🧪 Testing](README-testing.md) | 27 | Benchmarks, harnesses, evaluation methodology |
@@ -425,6 +425,7 @@ Counts use the recorded affiliations in all section tables: one count per unique
 | [The Swiss AI Lab IDSIA/USI/SUPSI](https://www.linkedin.com/company/idsia/) | [Framework] | 1 |
 | [The University of Texas MD Anderson Cancer Center](https://www.linkedin.com/company/mdandersoncancercenter/) | [Healthcare] | 1 |
 | [Theta Health](https://www.linkedin.com/company/trythetahealth/) | [Healthcare] | 1 |
+| [ThinGenious PC](https://www.linkedin.com/company/thingenious/) | [Framework] | 1 |
 | [Tianjin University](https://www.linkedin.com/school/tianjin-university/) | [Security] | 1 |
 | [Tianqiao and Chrissy Chen Institute](https://www.linkedin.com/company/chen-institute/) | [Healthcare] | 1 |
 | [TikTok](https://www.linkedin.com/company/tiktok/) | [Framework] | 1 |
@@ -483,6 +484,7 @@ Counts use the recorded affiliations in all section tables: one count per unique
 | [vivo](https://www.linkedin.com/company/vivo-smartphone) | [Automation] | 1 |
 | [VLM Run](https://www.linkedin.com/company/vlm-run/) | [Vision] | 1 |
 | [Vrije Universiteit Amsterdam](https://www.linkedin.com/school/vrije-universiteit-amsterdam/) | [Research] | 1 |
+| [Waldiez PC](https://www.linkedin.com/company/waldiez/) | [Framework] | 1 |
 | [Washington State University](https://www.linkedin.com/school/washington-state-university-tri-cities/) | [OT/IoT] | 1 |
 | [Wayne State University](https://www.linkedin.com/school/wayne-state-university/) | [Testing] | 1 |
 | [Wellstar Health System](https://www.linkedin.com/company/wellstar-health-system/) | [Healthcare] | 1 |

@@ -2,6 +2,7 @@
 
 | Research | Companies / Institutions (author affiliations) | Links |
 |----------|-----------------------------------------------|-----------|
+| ⚙️ Wactorz: Self-Writing LLM Agents That Discover, Repair, and Migrate at the Edge ⚙️ | [Waldiez PC](https://www.linkedin.com/company/waldiez/); [ThinGenious PC](https://www.linkedin.com/company/thingenious/) | [Post](https://lnkd.in/p/dZgGEqHs) · [Paper](https://arxiv.org/abs/2611.29619) |
 | 🧬 DUET: Co-Evolving Solver and Grader Agents 🧬 | [University of Virginia](https://www.linkedin.com/school/university-of-virginia/); [Microsoft](https://www.linkedin.com/company/microsoft/) | [Post](https://lnkd.in/p/dXsjSXCr) · [Paper](https://arxiv.org/abs/2610.04087) |
 | ⚡ JevAgentHarness: Benchmarking, Deploying and Training Decision Models That Share Control with LLMs ⚡ | [University of Illinois Urbana-Champaign](https://www.linkedin.com/school/university-of-illinois-urbana-champaign/); [Princeton University](https://www.linkedin.com/school/princeton-university/); [Google](https://www.linkedin.com/company/google/) | [Post](https://lnkd.in/p/d8mT5_AA) · [Paper](https://arxiv.org/abs/2610.21412) |
 | 🤝 AgentBaton: Efficient Model Collaboration in Agentic Tasks 🤝 | [NVIDIA](https://www.linkedin.com/company/nvidia/); [The Hong Kong University of Science and Technology](https://www.linkedin.com/school/hkust/); [University of Illinois Urbana-Champaign](https://www.linkedin.com/school/university-of-illinois-urbana-champaign/) | [Post](https://lnkd.in/p/dkXH5dtE) · [Paper](https://arxiv.org/abs/2610.35959) |
