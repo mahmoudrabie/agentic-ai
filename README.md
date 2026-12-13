@@ -43,7 +43,7 @@ If this saves you research time, starring the repo helps more builders discover 
 | [⚙️ Framework](README-framework.md) | 70 | Agent runtimes, memory, tools, orchestration |
 | [🔬 Research](README-research.md) | 67 | AI scientists, deep research, autonomous discovery |
 | [🛡️ Security](README-security.md) | 60 | Prompt injection, red teaming, cyber agents, defenses |
-| [🧪 Testing](README-testing.md) | 27 | Benchmarks, harnesses, evaluation methodology |
+| [🧪 Testing](README-testing.md) | 28 | Benchmarks, harnesses, evaluation methodology |
 | [🧠 Reasoning](README-reasoning.md) | 26 | Inference, deliberation, cognitive architectures |
 | [💊 Healthcare](README-healthcare.md) | 16 | Medical agents, diagnosis, pharma, biomedical research |
 | [💻 Software Engineering](README-software-engineering.md) | 16 | Coding agents, debugging, refactoring, code review |
@@ -76,8 +76,8 @@ Counts use the recorded affiliations in all section tables: one count per unique
 | [Google](https://www.linkedin.com/company/google/) | [Automation], [Framework], [Healthcare], [Reasoning], [Research], [Security], [Software Engineering], [Testing] | 24 |
 | [Microsoft](https://www.linkedin.com/company/microsoft/) | [Automation], [Ethics and Safety], [Foundation Models], [Framework], [Reasoning], [Research], [Security], [Software Engineering], [Testing] | 22 |
 | [University of California, Berkeley](https://www.linkedin.com/school/uc-berkeley/) | [Foundation Models], [Framework], [Physical AI/Robotics], [Research], [Security], [Testing] | 21 |
+| [National University of Singapore](https://www.linkedin.com/school/national-university-of-singapore/) | [Foundation Models], [Framework], [Healthcare], [Physical AI/Robotics], [Reasoning], [Research], [Security], [Testing] | 19 |
 | [NVIDIA](https://www.linkedin.com/company/nvidia/) | [Foundation Models], [Framework], [Gaming], [Hardware Design], [Physical AI/Robotics], [Reasoning], [Research], [Security], [Software Engineering], [Vision] | 19 |
-| [National University of Singapore](https://www.linkedin.com/school/national-university-of-singapore/) | [Foundation Models], [Framework], [Healthcare], [Physical AI/Robotics], [Reasoning], [Research], [Security], [Testing] | 18 |
 | [Meta](https://www.linkedin.com/company/meta/) | [Framework], [Reasoning], [Recommendation], [Research], [Security], [Testing], [Vision] | 16 |
 | [Carnegie Mellon University](https://www.linkedin.com/school/carnegie-mellon-university/) | [Ethics and Safety], [Foundation Models], [Framework], [Healthcare], [Physical AI/Robotics], [Reasoning], [Research], [Security], [Software Engineering], [Testing] | 15 |
 | [Nanyang Technological University](https://www.linkedin.com/school/ntusg/) | [Foundation Models], [Framework], [Reasoning], [Recommendation], [Research], [Security], [Software Engineering], [Testing] | 14 |
@@ -88,11 +88,11 @@ Counts use the recorded affiliations in all section tables: one count per unique
 | [Tsinghua University](https://www.linkedin.com/school/tsinghua-university/) | [Design], [Framework], [Healthcare], [Reasoning], [Recommendation], [Research], [Security] | 12 |
 | [University of California, San Diego](https://www.linkedin.com/school/ucsandiego/) | [Framework], [Healthcare], [Networking], [Planning], [Reasoning], [Recommendation], [Research], [Security], [Testing] | 12 |
 | [Alibaba Group](https://www.linkedin.com/company/alibaba-group/) | [Automation], [Framework], [Reasoning], [Research], [Software Engineering], [Testing] | 11 |
-| [Zhejiang University](https://www.linkedin.com/school/zhejiang-university/) | [Framework], [Hardware Design], [Reasoning], [Research], [Security] | 10 |
+| [Zhejiang University](https://www.linkedin.com/school/zhejiang-university/) | [Framework], [Hardware Design], [Reasoning], [Research], [Security], [Testing] | 11 |
+| [The Chinese University of Hong Kong](https://www.linkedin.com/school/the-chinese-university-of-hong-kong/) | [Automation], [Foundation Models], [Framework], [Security], [Testing], [Vision] | 10 |
 | [Harvard University](https://www.linkedin.com/school/harvard-university/) | [Framework], [Healthcare], [Reasoning], [Research], [Testing] | 9 |
 | [Massachusetts Institute of Technology](https://www.linkedin.com/school/mit/) | [Design], [Framework], [Healthcare], [Research], [Security], [Testing] | 9 |
 | [Shanghai Jiao Tong University](https://www.linkedin.com/school/sjtu1896/) | [Automation], [Framework], [Networking], [Reasoning], [Research], [Software Engineering] | 9 |
-| [The Chinese University of Hong Kong](https://www.linkedin.com/school/the-chinese-university-of-hong-kong/) | [Automation], [Foundation Models], [Framework], [Security], [Testing], [Vision] | 9 |
 | [University of Chicago](https://www.linkedin.com/school/uchicago/) | [Framework], [Gaming], [Reasoning], [Research], [Security], [Testing] | 9 |
 | [The Hong Kong University of Science and Technology](https://www.linkedin.com/school/hkust/) | [Automation], [Foundation Models], [Framework], [Healthcare], [Research], [Security], [Vision] | 8 |
 | [University of California, Santa Barbara](https://www.linkedin.com/school/ucsantabarbara/) | [Ethics and Safety], [Framework], [Research], [Security], [Testing] | 8 |
@@ -125,10 +125,12 @@ Counts use the recorded affiliations in all section tables: one count per unique
 | [Pennsylvania State University](https://www.linkedin.com/school/penn-state-university/) | [Automation], [Framework], [Reasoning], [Research], [Security] | 5 |
 | [Purdue University](https://www.linkedin.com/school/purdue-university/) | [Automation], [Framework], [Security], [Testing] | 5 |
 | [ServiceNow](https://www.linkedin.com/company/servicenow/) | [Automation], [Framework], [Research], [Security] | 5 |
+| [Shanghai Artificial Intelligence Laboratory](https://www.linkedin.com/company/%E4%B8%8A%E6%B5%B7%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%AE%9E%E9%AA%8C%E5%AE%A4/) | [Automation], [Reasoning], [Research], [Testing] | 5 |
 | [Shanghai Innovation Institute](https://www.linkedin.com/company/sii2024/) | [Automation], [Framework], [Reasoning] | 5 |
 | [Texas A&M University](https://www.linkedin.com/school/texas-a%26m-university/) | [Framework], [Planning], [Research], [Testing] | 5 |
 | [University of Pennsylvania](https://www.linkedin.com/school/university-of-pennsylvania/) | [Framework], [Research], [Security], [Testing] | 5 |
 | [Vector Institute](https://www.linkedin.com/company/vector-institute/) | [Research], [Security] | 5 |
+| [Westlake University](https://www.linkedin.com/school/westlakeuniversity/) | [Framework], [Hardware Design], [Research], [Testing], [Vision] | 5 |
 | [Yale University](https://www.linkedin.com/school/yale-university/) | [Healthcare], [Reasoning], [Research], [Security], [Testing] | 5 |
 | [Alias Robotics](https://www.linkedin.com/company/alias-robotics/) | [OT/IoT], [Security] | 4 |
 | [Ant Group](https://www.linkedin.com/company/antgroup/) | [Research], [Security] | 4 |
@@ -140,10 +142,10 @@ Counts use the recorded affiliations in all section tables: one count per unique
 | [Imperial College London](https://www.linkedin.com/school/imperial-college-london/) | [Healthcare], [Research], [Testing] | 4 |
 | [Institute of Automation, Chinese Academy of Sciences](https://www.linkedin.com/school/institute-of-automation-chinese-academy-of-sciences/) | [Automation], [Gaming], [Reasoning], [Research] | 4 |
 | [Mila – Quebec AI Institute](https://www.linkedin.com/school/mila-quebec/) | [Automation], [Framework], [Research], [Security] | 4 |
+| [Nanjing University](https://www.linkedin.com/school/nanjing-university/) | [Framework], [Security], [Testing] | 4 |
 | [OpenAI](https://www.linkedin.com/company/openai/) | [Automation], [Foundation Models], [Security] | 4 |
 | [Renmin University of China](https://www.linkedin.com/school/renmin-university-of-china/) | [Reasoning], [Research] | 4 |
 | [Sakana AI](https://www.linkedin.com/company/sakana-ai/) | [Reasoning], [Research] | 4 |
-| [Shanghai Artificial Intelligence Laboratory](https://www.linkedin.com/company/%E4%B8%8A%E6%B5%B7%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%AE%9E%E9%AA%8C%E5%AE%A4/) | [Automation], [Reasoning], [Research] | 4 |
 | [The Ohio State University](https://www.linkedin.com/school/the-ohio-state-university/) | [Ethics and Safety], [Research], [Testing] | 4 |
 | [University of California, Santa Cruz](https://www.linkedin.com/school/ucsc/) | [Framework], [Research], [Testing] | 4 |
 | [University of Notre Dame](https://www.linkedin.com/school/university-of-notre-dame/) | [Ethics and Safety], [Framework], [Recommendation], [Research] | 4 |
@@ -152,7 +154,6 @@ Counts use the recorded affiliations in all section tables: one count per unique
 | [University of Waterloo](https://www.linkedin.com/school/uwaterloo/) | [Research], [Testing] | 4 |
 | [Virginia Tech](https://www.linkedin.com/school/virginia-tech/) | [Framework], [Security], [Vision] | 4 |
 | [Washington University in St. Louis](https://www.linkedin.com/school/washington-university-in-st-louis/) | [Framework], [Security], [Testing] | 4 |
-| [Westlake University](https://www.linkedin.com/school/westlakeuniversity/) | [Framework], [Hardware Design], [Research], [Vision] | 4 |
 | [Xi’an Jiaotong University](https://www.linkedin.com/school/xi%27an-jiaotong-university/) | [Framework], [Research], [Security], [Smart Cities] | 4 |
 | [Adobe](https://www.linkedin.com/company/adobe/) | [Framework], [Recommendation], [Testing] | 3 |
 | [AMD](https://www.linkedin.com/company/amd/) | [Research], [Testing] | 3 |
@@ -163,7 +164,6 @@ Counts use the recorded affiliations in all section tables: one count per unique
 | [King Abdullah University of Science and Technology](https://www.linkedin.com/school/kaust/) | [Framework], [Gaming], [Vision] | 3 |
 | [King’s College London](https://www.linkedin.com/school/king%27s-college-london/) | [Healthcare], [Research] | 3 |
 | [Lambda](https://www.linkedin.com/company/lambda-cloud/) | [Planning], [Research] | 3 |
-| [Nanjing University](https://www.linkedin.com/school/nanjing-university/) | [Framework], [Security], [Testing] | 3 |
 | [Tencent](https://www.linkedin.com/company/tencentglobal/) | [Automation], [Vision] | 3 |
 | [The University of Tokyo](https://www.linkedin.com/school/university-of-tokyo/) | [Foundation Models], [Framework], [Testing] | 3 |
 | [Tongji University](https://www.linkedin.com/school/tongji-university/) | [Framework], [Reasoning] | 3 |
@@ -208,6 +208,7 @@ Counts use the recorded affiliations in all section tables: one count per unique
 | [Sun Yat-sen University](https://www.linkedin.com/school/sun-yat-sen-univeristy/) | [Healthcare], [Research] | 2 |
 | [The Hong Kong Polytechnic University](https://www.linkedin.com/school/hong-kong-polytechnic-university/) | [Framework], [Reasoning] | 2 |
 | [The University of Texas at Dallas](https://www.linkedin.com/school/university-of-texas-at-dallas/) | [Framework] | 2 |
+| [Tianjin University](https://www.linkedin.com/school/tianjin-university/) | [Security], [Testing] | 2 |
 | [UK AI Security Institute](https://www.linkedin.com/company/ai-security-institute/) | [Security] | 2 |
 | [University of British Columbia](https://www.linkedin.com/school/universityofbc/) | [Research] | 2 |
 | [University of California, Irvine](https://www.linkedin.com/school/university-of-california-irvine/) | [Security], [Testing] | 2 |
@@ -391,6 +392,7 @@ Counts use the recorded affiliations in all section tables: one count per unique
 | [Santa Clara University](https://www.linkedin.com/school/santa-clara-university/) | [Testing] | 1 |
 | [SAP](https://www.linkedin.com/company/sap/) | [Software Engineering] | 1 |
 | [SciLifeLab](https://www.linkedin.com/company/scilifelab/) | [Testing] | 1 |
+| [SecondAct](https://2act.ai/) | [Testing] | 1 |
 | [SemiAnalysis](https://www.linkedin.com/company/semianalysis/) | [Framework] | 1 |
 | [Sentient Foundation](https://www.linkedin.com/company/sentient-foundation/) | [Reasoning] | 1 |
 | [Shanda Group](https://www.linkedin.com/company/shanda-group/) | [Reasoning] | 1 |
@@ -426,7 +428,6 @@ Counts use the recorded affiliations in all section tables: one count per unique
 | [The University of Texas MD Anderson Cancer Center](https://www.linkedin.com/company/mdandersoncancercenter/) | [Healthcare] | 1 |
 | [Theta Health](https://www.linkedin.com/company/trythetahealth/) | [Healthcare] | 1 |
 | [ThinGenious PC](https://www.linkedin.com/company/thingenious/) | [Framework] | 1 |
-| [Tianjin University](https://www.linkedin.com/school/tianjin-university/) | [Security] | 1 |
 | [Tianqiao and Chrissy Chen Institute](https://www.linkedin.com/company/chen-institute/) | [Healthcare] | 1 |
 | [TikTok](https://www.linkedin.com/company/tiktok/) | [Framework] | 1 |
 | [Together AI](https://www.linkedin.com/company/togethercomputer/) | [Reasoning] | 1 |
@@ -458,6 +459,7 @@ Counts use the recorded affiliations in all section tables: one count per unique
 | [University of Hamburg](https://www.linkedin.com/school/unihamburg/) | [Research] | 1 |
 | [University of Ioannina](https://www.linkedin.com/school/university-of-ioannina/) | [Transportation] | 1 |
 | [University of Klagenfurt](https://www.linkedin.com/school/universitat-klagenfurt/) | [OT/IoT] | 1 |
+| [University of Macau](https://www.linkedin.com/school/universityofmacau/) | [Testing] | 1 |
 | [University of Malta](https://www.linkedin.com/school/university-of-malta/) | [Testing] | 1 |
 | [University of Manchester](https://www.linkedin.com/school/university-of-manchester/) | [Healthcare] | 1 |
 | [University of Naples Federico II](https://www.linkedin.com/school/unina/) | [Security] | 1 |
