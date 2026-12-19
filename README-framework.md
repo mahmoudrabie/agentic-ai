@@ -2,6 +2,7 @@
 
 | Research | Companies / Institutions (author affiliations) | Links |
 |----------|-----------------------------------------------|-----------|
+| 🧠 System 1 agents: a method for local, reliable and fast agentic AI 🧠 | [University of Crete](https://www.linkedin.com/school/university-of-crete/); [Karolinska Institutet](https://www.linkedin.com/school/karolinska-institutet/); [University Hospital of Heraklion](https://www.linkedin.com/company/university-hospital-of-heraklion/) | [Post](https://lnkd.in/p/eAKKRtjs) · [Paper](https://arxiv.org/abs/2611.21053) |
 | ⚙️ Wactorz: Self-Writing LLM Agents That Discover, Repair, and Migrate at the Edge ⚙️ | [Waldiez PC](https://www.linkedin.com/company/waldiez/); [ThinGenious PC](https://www.linkedin.com/company/thingenious/) | [Post](https://lnkd.in/p/dZgGEqHs) · [Paper](https://arxiv.org/abs/2611.29619) |
 | 🧬 DUET: Co-Evolving Solver and Grader Agents 🧬 | [University of Virginia](https://www.linkedin.com/school/university-of-virginia/); [Microsoft](https://www.linkedin.com/company/microsoft/) | [Post](https://lnkd.in/p/dXsjSXCr) · [Paper](https://arxiv.org/abs/2610.04087) |
 | ⚡ JevAgentHarness: Benchmarking, Deploying and Training Decision Models That Share Control with LLMs ⚡ | [University of Illinois Urbana-Champaign](https://www.linkedin.com/school/university-of-illinois-urbana-champaign/); [Princeton University](https://www.linkedin.com/school/princeton-university/); [Google](https://www.linkedin.com/company/google/) | [Post](https://lnkd.in/p/d8mT5_AA) · [Paper](https://arxiv.org/abs/2610.21412) |

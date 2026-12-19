@@ -40,7 +40,7 @@ If this saves you research time, starring the repo helps more builders discover 
 
 | Domain | Researches | Focus |
 | --- | ---: | --- |
-| [⚙️ Framework](README-framework.md) | 70 | Agent runtimes, memory, tools, orchestration |
+| [⚙️ Framework](README-framework.md) | 71 | Agent runtimes, memory, tools, orchestration |
 | [🔬 Research](README-research.md) | 67 | AI scientists, deep research, autonomous discovery |
 | [🛡️ Security](README-security.md) | 60 | Prompt injection, red teaming, cyber agents, defenses |
 | [🧪 Testing](README-testing.md) | 28 | Benchmarks, harnesses, evaluation methodology |
@@ -317,6 +317,7 @@ Counts use the recorded affiliations in all section tables: one count per unique
 | [Jilin University](https://www.linkedin.com/school/jilin-university/) | [Framework] | 1 |
 | [Johns Hopkins Medicine](https://www.linkedin.com/company/johns-hopkins-medicine/) | [Healthcare] | 1 |
 | [JPMorgan Chase](https://www.linkedin.com/company/jpmorganchase/) | [Testing] | 1 |
+| [Karolinska Institutet](https://www.linkedin.com/school/karolinska-institutet/) | [Framework] | 1 |
 | [Kaze Technologies / Kaze Consulting](https://www.linkedin.com/company/kazeconsulting/) | [Framework] | 1 |
 | [Kent State University](https://www.linkedin.com/school/kent-state-university/) | [Blockchain] | 1 |
 | [Khalifa University](https://www.linkedin.com/school/khalifauniversity/) | [Networking] | 1 |
@@ -441,6 +442,7 @@ Counts use the recorded affiliations in all section tables: one count per unique
 | [UNINOVA](https://www.linkedin.com/company/uninova/) | [Automation] | 1 |
 | [Uniphore](https://www.linkedin.com/company/uniphore/) | [Security] | 1 |
 | [University College Cork](https://www.linkedin.com/company/school-of-computer-science-information-technology-ucc/) | [Framework] | 1 |
+| [University Hospital of Heraklion](https://www.linkedin.com/company/university-hospital-of-heraklion/) | [Framework] | 1 |
 | [University of Aberdeen](https://www.linkedin.com/school/university-of-aberdeen/) | [Framework] | 1 |
 | [University of Alberta](https://www.linkedin.com/school/university-of-alberta/) | [Framework] | 1 |
 | [University of Applied Sciences Northwestern Switzerland](https://www.linkedin.com/school/fachhochschule-nordwestschweiz-fhnw/) | [Security] | 1 |
@@ -452,6 +454,7 @@ Counts use the recorded affiliations in all section tables: one count per unique
 | [University of California, Riverside](https://www.linkedin.com/school/university-of-california-riverside/) | [Testing] | 1 |
 | [University of California, San Francisco](https://www.linkedin.com/school/ucsf/) | [Testing] | 1 |
 | [University of Connecticut](https://www.linkedin.com/school/university-of-connecticut/) | [Reasoning] | 1 |
+| [University of Crete](https://www.linkedin.com/school/university-of-crete/) | [Framework] | 1 |
 | [University of Florida](https://www.linkedin.com/school/uflorida/) | [Hardware Design] | 1 |
 | [University of Georgia](https://www.linkedin.com/school/university-of-georgia/) | [Security] | 1 |
 | [University of Göttingen](https://www.linkedin.com/school/-university-of-goettingen/) | [Security] | 1 |
