@@ -43,7 +43,7 @@ If this saves you research time, starring the repo helps more builders discover 
 | [⚙️ Framework](README-framework.md) | 71 | Agent runtimes, memory, tools, orchestration |
 | [🔬 Research](README-research.md) | 67 | AI scientists, deep research, autonomous discovery |
 | [🛡️ Security](README-security.md) | 60 | Prompt injection, red teaming, cyber agents, defenses |
-| [🧪 Testing](README-testing.md) | 28 | Benchmarks, harnesses, evaluation methodology |
+| [🧪 Testing](README-testing.md) | 29 | Benchmarks, harnesses, evaluation methodology |
 | [🧠 Reasoning](README-reasoning.md) | 26 | Inference, deliberation, cognitive architectures |
 | [💊 Healthcare](README-healthcare.md) | 16 | Medical agents, diagnosis, pharma, biomedical research |
 | [💻 Software Engineering](README-software-engineering.md) | 16 | Coding agents, debugging, refactoring, code review |
@@ -117,6 +117,7 @@ Counts use the recorded affiliations in all section tables: one count per unique
 | [University of Maryland](https://www.linkedin.com/school/university-of-maryland/) | [Foundation Models], [Framework], [Gaming], [Hardware Design], [Testing], [Vision] | 6 |
 | [University of Michigan](https://www.linkedin.com/school/university-of-michigan/) | [Framework], [Healthcare], [Physical AI/Robotics], [Testing] | 6 |
 | [University of Wisconsin-Madison](https://www.linkedin.com/school/uwmadison/) | [Foundation Models], [Research], [Security], [Testing] | 6 |
+| [Cisco](https://www.linkedin.com/company/cisco/) | [Framework], [Networking], [Research], [Security], [Testing] | 5 |
 | [Cornell University](https://www.linkedin.com/school/cornell-university/) | [Framework], [Research], [Security], [Testing] | 5 |
 | [Duke University](https://www.linkedin.com/school/duke-university/) | [Framework], [Recommendation], [Security], [Testing] | 5 |
 | [Michigan State University](https://www.linkedin.com/school/michigan-state-university/) | [Automation], [Framework], [Reasoning], [Security], [Testing] | 5 |
@@ -136,7 +137,6 @@ Counts use the recorded affiliations in all section tables: one count per unique
 | [Ant Group](https://www.linkedin.com/company/antgroup/) | [Research], [Security] | 4 |
 | [Arizona State University](https://www.linkedin.com/school/arizona-state-university/) | [Framework], [Healthcare], [Security], [Testing] | 4 |
 | [Broad Institute of MIT and Harvard](https://www.linkedin.com/company/broad-institute_2/) | [Healthcare], [Research] | 4 |
-| [Cisco](https://www.linkedin.com/company/cisco/) | [Framework], [Networking], [Research], [Security] | 4 |
 | [Emory University](https://www.linkedin.com/school/emory-university/) | [Framework], [Healthcare], [Reasoning], [Testing] | 4 |
 | [Huawei](https://www.linkedin.com/company/huawei/) | [Framework], [Gaming], [Research], [Software Engineering] | 4 |
 | [Imperial College London](https://www.linkedin.com/school/imperial-college-london/) | [Healthcare], [Research], [Testing] | 4 |
